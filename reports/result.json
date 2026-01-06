@@ -1,0 +1,77 @@
+[
+  {
+    "line": 1,
+    "elements": [
+      {
+        "line": 13,
+        "name": "Login should not be success",
+        "description": "",
+        "id": "mnf-test;login-should-not-be-success",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "error_message": "java.lang.NullPointerException: Cannot invoke \"org.openqa.selenium.remote.RemoteWebDriver.findElement(org.openqa.selenium.By)\" because \"steps.Loginsteps.driver\" is null\r\n\tat steps.Loginsteps.userEntersTheUsernameAsAnishMailinatorCom(Loginsteps.java:55)\r\n\tat ✽.User Enters the username as anish@mailinator.com(src\\test\\java\\Features\\login.feature:14)\r\n",
+              "duration": 7374800,
+              "status": "failed"
+            },
+            "line": 14,
+            "name": "User Enters the username as anish@mailinator.com",
+            "match": {
+              "location": "Loginsteps.userEntersTheUsernameAsAnishMailinatorCom()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 8500,
+              "status": "skipped"
+            },
+            "line": 15,
+            "name": "User Enters the password as anish",
+            "match": {
+              "location": "Loginsteps.userEntersThePasswordAsAnish()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 4500,
+              "status": "skipped"
+            },
+            "line": 16,
+            "name": "User clicks on the login button",
+            "match": {
+              "location": "Loginsteps.userClicksOnTheLoginButton()"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 2200,
+              "status": "skipped"
+            },
+            "line": 17,
+            "name": "Login should not be success",
+            "match": {
+              "location": "Loginsteps.loginShouldNotBeSuccess()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Smoke"
+          }
+        ]
+      }
+    ],
+    "name": "MNF Test",
+    "description": "",
+    "id": "mnf-test",
+    "keyword": "Feature",
+    "uri": "src\\test\\java\\Features\\login.feature",
+    "tags": []
+  }
+]
